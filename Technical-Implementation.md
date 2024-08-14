@@ -26,6 +26,8 @@ The Orphanet nomenclature files for coding are delivered on an annual basis, in 
 
 The Orphanet nomenclature pack compiles various files (listed below) which provide the computable information necessary to achieve implementation of ORPHAcodes in health information systems, and ensure easier and accurate coding. These files are updated once a year, in 9 different languages: Czech, Dutch, English, French, German, Italian, Polish, Portuguese and Spanish. Excel and PDF files are available in English and are common to all Orphanet nomenclature pack.
 
+The main format is **XML** which could be parsed or used with Xpath queries
+
 Each year the Orphanet nomenclature pack includes :
 
 * Orphanet nomenclature file ( [XML Schema Definitions](https://www.orphadata.com/xsd-jpg/ORPHAnomenclature_en.xsd) and [JPEG ](https://www.orphadata.com/xsd-jpg/ORPHAnomenclature_en.jpg)representations for this file).
@@ -36,7 +38,18 @@ Each year the Orphanet nomenclature pack includes :
 * Orphanet nomenclature differential file (Excel file) which provides the key changes made to the nomenclature compared to the previous version.
 * Description file ( [PDF ](https://www.orphadata.com/docs/ORPHAnomenclaturexmlcontent.pdf)file describing the xml files enclosed in the Orphanet nomenclature pack for coding).
 
+### API format
+[The Orphacode API](https://api.orphacode.org/) will return results in JSON format.
 
+# FAQ
+### How to convert XML to csv/excel files
+XML is usually a format used to be parsed with languages such "python", "java" etc.
+Somehow, for non technical people, this could be easily converted into csv/excel files.
 
+**Warning** this "tips" could may not work on your computer, depending of your own configuration. More over, this "automated" conversion could lead to misinterpretation of some datasets.  
 
+Pre-requisite: having Excel (above 2003 version) on a windows OS computer (seems not working properly on other platforms)
+
+Once a XML files downloaded or unzipped on your computer, you can open it with Microsoft Excel. The software will attempt to interprete the content and generate a "flat" version of it. Once the conversion done, you can save the file into csv or excel format.
+Please not that Excel will generate several columns, trying to deal with the XML structure and therefore Excel will generate automatically names for those columns. Some of the columns names will be based on the XML tag, some of the names won't...
 
