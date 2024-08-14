@@ -20,8 +20,20 @@ Orphanet provides also the Orphanet Rare Diseases Ontology (ORDO), which is not 
 ### Orphanet Nomenclature update
 The Orphanet nomenclature files for coding are delivered on an annual basis, in July. The previous versions stay available on the [RD-CODE GitHub](https://github.com/orphanet-rare-diseases-issues/RD-CODE) project as well as the change logs.
 
-# Files format
+# Files and datasets format 
+### Orphanet Nomenclature Pack zip archives
+[(https://www.orphadata.com/pack-nomenclature/)](https://www.orphadata.com/pack-nomenclature/)
+The Orphanet nomenclature pack compiles various files (listed below) which provide the computable information necessary to achieve implementation of ORPHAcodes in health information systems, and ensure easier and accurate coding. These files are updated once a year, in 9 different languages: Czech, Dutch, English, French, German, Italian, Polish, Portuguese and Spanish. Excel and PDF files are available in English and are common to all Orphanet nomenclature pack.
 
+Each year the Orphanet nomenclature pack includes :
+
+    Orphanet nomenclature file ( [XML Schema Definitions](https://www.orphadata.com/xsd-jpg/ORPHAnomenclature_en.xsd) and [JPEG ](https://www.orphadata.com/xsd-jpg/ORPHAnomenclature_en.jpg)representations for this file).
+    Orphanet to ICD-10 (  [XML Schema Definitions](https://www.orphadata.com/xsd-jpg/ORPHA_ICD10_mapping_en_2020.xsd) and  [JPEG ](https://www.orphadata.com/xsd-jpg/ORPHA_ICD10_mapping_en_2020.jpg)representations for this files) and ICD-11 mapping files  (  [XML Schema Definitions](https://www.orphadata.com/xsd-jpg/ORPHA_ICD11_mapping_en_newversion_2024.xsd) and  [JPEG](https://www.orphadata.com/xsd-jpg/ORPHA_ICD11_mapping_en_newversion_2024.jpg)).
+    Orphanet classifications files by medical specialities ( [XML Schema Definitions](https://www.orphadata.com/xsd-jpg/ORPHAclassification_en.jpg) and [JPEG ](https://www.orphadata.com/xsd-jpg/ORPHAclassification_en.jpg)representations for these files).
+    Linearisation file attributing one preferential medical specialty to every clinical entity ( [XML Schema Definitions](https://www.orphadata.com/xsd-jpg/ORPHAlinearisation_en.xsd) and [JPEG ](https://www.orphadata.com/xsd-jpg/ORPHAlinearisation_en.jpg)representations for this file).
+    Master file (Excel file), the minimal set of ORPHAcodes, aligned with ICD-10 codes, that should be used for data sharing and statistical purposes at EU-level. More information about the Master file can be found [here](https://www.orphadata.com/docs/Specification-and-implementation-manual-of-the-Master-file-for-statistical-reporting-with-ORPHAcodes.pdf).
+    Orphanet nomenclature differential file (Excel file) which provides the key changes made to the nomenclature compared to the previous version.
+    Description file ( [PDF ](https://www.orphadata.com/docs/ORPHAnomenclaturexmlcontent.pdf)file describing the xml files enclosed in the Orphanet nomenclature pack for coding).
 
 
 
