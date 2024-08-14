@@ -1,4 +1,4 @@
-# Ways to access Orphacodes Nomenclature datasets and services 
+# Ways to access ORPHAcodes Nomenclature datasets and services 
 
 ### ORPHADATA platform
 Orphadata.com [https://www.orphadata.com](https://www.orphadata.com) give access to the ORPHAcodes nomenclature pack files. Go to [https://www.orphadata.com/pack-nomenclature/ page](https://www.orphadata.com/pack-nomenclature/)
@@ -41,8 +41,8 @@ Each year the Orphanet nomenclature pack includes :
 ### API format
 [The Orphacode API](https://api.orphacode.org/) will return results in JSON format.
 
-# API Orphacode
-The Orphacode API is available through [https://api.orphacode.org](https://api.orphacode.org)
+# API ORPHAcodes
+The ORPHAcodes API is available through [https://api.orphacode.org](https://api.orphacode.org)
 ### Documentation
 It's compliant with OpenAPI standard 3.0 [https://api.orphacode.org/openapi.json](openapi.json)
 The API is fully documented. Every available "get" are described with expected parameters and results examples with Response Body and Response Header
@@ -63,6 +63,23 @@ Some JSON responses will contain a "Date" field
 
 Please note : This Date file indicate when the export of the content has been made from the Orphanet Knowledge base to generate the Orphanet Nomenclature Pack. **It's not the creation nor update date of particular concept or entity**.
 
+### API key
+Even if an API key is needed to test and use the API, for now it's not necessary to subscribe to the API. Any "token key" could be used.
+For instance (using CURL):
+`curl -X GET "https://api.orphacode.org/EN/ClinicalEntity/orphacode/558/Definition" -H  "accept: application/json" -H  "apiKey: token"`
+
+### Hosting & ElasticSearch
+the API ORPHAcodes front is hosted by a third party ["GANDI"](https://www.gandi.net/en) french based company. [(Terms of use)](https://www.gandi.net/en/contracts/terms-of-use). As the ORPHAcodes Nomenclature Pack is free of sensitive or personal data (no patients data), GDPR or Health data hosting constrains does not apply.
+the API ORPHAcodes use an ElasticSearch cloud instance to serve queries and results.
+
+### Availability
+The ORPHAcodes API is freely accessible, and no subscription is needed for now. Therefore there is no "contract" or SLA (Service Level Agreement) available or possible. We cannot guarantee access 24/7 or constant performances on queries. (Even if the uptime is above 99% since 2022)
+
+### Licensing
+We have chosen to apply the Commons Attribution 4.0 International (CC BY 4.0) to all copyrightable parts of our databases. This means that you are free to copy, distribute, display and make commercial use of these databases in all legislations, provided you give us credit.
+
+### Usage consideration
+You are free to implement the API within your own solutions/software/apps, but considering the Availability chapter above, using directly the API in a front-end production environment could be not fully recommended.
 
 
 
