@@ -41,6 +41,10 @@ Each year the Orphanet nomenclature pack includes :
 ### API format
 [The Orphacode API](https://api.orphacode.org/) will return results in JSON format.
 
+# API Orphacode
+The Orphacode API is available through [https://api.orphacode.org](https://api.orphacode.org)
+It's compliant with OpenAPI standard 3.0 [https://api.orphacode.org/openapi.json](openapi.json)
+
 # FAQ
 ### How to convert XML to csv/excel files
 XML is usually a format used to be parsed with languages such "python", "java" etc.
