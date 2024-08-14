@@ -43,7 +43,28 @@ Each year the Orphanet nomenclature pack includes :
 
 # API Orphacode
 The Orphacode API is available through [https://api.orphacode.org](https://api.orphacode.org)
+### Documentation
 It's compliant with OpenAPI standard 3.0 [https://api.orphacode.org/openapi.json](openapi.json)
+The API is fully documented. Every available "get" are described with expected parameters and results examples with Response Body and Response Header
+
+### Format
+The main format returned by the API calls will be JSON
+
+### Dates & Updates
+As the API is based on the yearly Orphanet Nomenclature Pack Content, there is no intermediate updates between version. Therefore, you don't need to check for changes until the next releases.
+
+Some JSON responses will contain a "Date" field
+
+`{
+  "ORPHAcode": 558,
+  "Definition": "Marfan syndrome is a systemic disease of connective tissue characterized by a variable combination of cardiovascular, musculo-skeletal, ophthalmic and pulmonary manifestations.",
+  "Date": "2024-06-27 12:14:14"
+}`
+
+Please note : This Date file indicate when the export of the content has been made from the Orphanet Knowledge base to generate the Orphanet Nomenclature Pack. **It's not the creation nor update date of particular concept or entity**.
+
+
+
 
 # FAQ
 ### How to convert XML to csv/excel files
