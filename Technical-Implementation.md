@@ -79,9 +79,17 @@ The ORPHAcodes API is freely accessible, and no subscription is needed for now. 
 We have chosen to apply the Commons Attribution 4.0 International (CC BY 4.0) to all copyrightable parts of our databases. This means that you are free to copy, distribute, display and make commercial use of these databases in all legislations, provided you give us credit.
 
 ### Usage consideration
-You are free to implement the API within your own solutions/software/apps, but considering the Availability chapter above, using directly the API in a front-end production environment could be not fully recommended.
+You are free to implement the API within your own solutions/software/apps, but considering the Availability chapter above, using directly the API in a front-end production environment could be not fully recommended. Especially to avoid critical dependicies.
+Consider also the yearly update of the content. Depending on your use case, it may not be relevant to repeat queries along the year until the next content release.
+Therefore, in most cases, the API is used to build your own backend for your software/app implementation. Some users have also done a mix between the XML files (to ingest large part of the dataset) and API to build their system.
 
-
+# Services
+### DATAVIZ
+"Dataviz" [(see description)](https://github.com/OD4RD/Main-Help-Desk/wiki/6.-Orphanet-Tools#dataviz ) is a tool build with the API Orphacodes.
+It illustrates a way to implement the API in order to exploit the ORPHAcodes nomenclature pack and visualise the data in several ways.
+As the content is based on the ORPHAcodes nomenclature pack and the API, it's updated each year also.
+It includes search features, classifications features, export features.
+[https://dataviz.orphacode.org/](https://dataviz.orphacode.org/)
 
 # FAQ
 ### How to convert XML to csv/excel files
