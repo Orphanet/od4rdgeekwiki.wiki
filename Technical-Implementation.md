@@ -91,6 +91,9 @@ As the content is based on the ORPHAcodes nomenclature pack and the API, it's up
 It includes search features, classifications features, export features.
 [https://dataviz.orphacode.org/](https://dataviz.orphacode.org/)
 
+# Updates
+As mentionned, the "Nomenclature Pack" content is updated on yearly basis (july). Therefore the dedicated API, Tools based on the API, Github repo are updated on the same yearly basis. There is no intermediate update, neither regarding the content or the format between annual release. Once the pack is released, no needs to check for changes until next release.
+
 # FAQ
 ### How to convert XML to csv/excel files
 XML is usually a format used to be parsed with languages such "python", "java" etc.
