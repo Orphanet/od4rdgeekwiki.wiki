@@ -18,7 +18,7 @@ Other datasets available from Orphadata.com *ARE NOT* part of the ORPHAcodes nom
 Orphanet provides also the Orphanet Rare Diseases Ontology (ORDO), which is not the ORPHAcodes nomenclature pack and is used for different purposes based on semantic technologies. See ["what-is-the-difference-between-the-orphanet-nomenclature-files-and-ordo"](https://github.com/OD4RD/Main-Help-Desk/wiki/6.-Orphanet-Tools#what-is-the-difference-between-the-orphanet-nomenclature-files-and-ordo) 
 
 ### Orphanet Nomenclature update
-The Orphanet nomenclature files for coding are delivered on an annual basis, in July. The previous versions stay available on the [RD-CODE GitHub](https://github.com/orphanet-rare-diseases-issues/RD-CODE) project as well as the change logs.
+The Orphanet nomenclature files for coding are delivered on an annual basis, in July. The previous versions stay available on the [RD-CODE GitHub](https://github.com/orphanet-rare-diseases-issues/RD-CODE) project as well as the change logs. the API api.orphacodes.org and derived tools are all based on the Orphanet Nomenclature content and therefore are updated on same annual basis.
 
 # Files and datasets format 
 ### Orphanet Nomenclature Pack zip archives
