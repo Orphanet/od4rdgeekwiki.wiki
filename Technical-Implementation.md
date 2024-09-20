@@ -1,6 +1,6 @@
 # Ways to access ORPHAcodes Nomenclature datasets and services 
 
-### ORPHADATA platform
+### Nomenclature "pack" files via ORPHADATA platform
 Orphadata.com [https://www.orphadata.com](https://www.orphadata.com) give access to the ORPHAcodes nomenclature pack files. Go to [https://www.orphadata.com/pack-nomenclature/ page](https://www.orphadata.com/pack-nomenclature/)
 
 ### Github Repository
